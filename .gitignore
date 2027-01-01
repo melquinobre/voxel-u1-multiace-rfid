@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.log
+*.tar
+*.tar.gz
+*.swu
+*.bin
+fixtures/
+backups/
+rfid_analysis/
+rfid_integration_analysis/
